@@ -1,0 +1,9 @@
+[services.kafka]
+root = "kafka"
+start = ""
+env = { EXTERNAL_HOST = "" }
+
+[services.redis]
+root = "redis"
+start = ""
+env = { REDIS_PASSWORD = "supersecretpassword" }
